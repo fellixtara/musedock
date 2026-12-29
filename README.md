@@ -1,16 +1,43 @@
-<p align="center"><img src="logo.png" alt="Logo MuseDock" width="160"></p>
+<div align="center">
+  <img src="logo.png" alt="Logo MuseDock" width="160">
 
-# MuseDock
+  <h1>MuseDock</h1>
 
-MuseDock adalah aplikasi Android untuk mengelola beberapa akun Muse
-(muse.ai) dalam satu aplikasi, dengan profil browser terpisah per akun
-dan jalur VPN/proxy per akun.
+  <p><strong>Container multi-akun Android untuk muse.ai, dengan sesi terpisah per akun, group chat, dan jalur VPN/proxy per akun.</strong></p>
 
-Versi terbaru: **v1.8.1**.
+  <p><em>Lightweight Android multi-account container for muse.ai: isolated sessions, group chat across accounts, and per-account VPN/proxy.</em></p>
+
+  <p>
+    <a href="https://github.com/fellixtara/musedock/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD_APK-RILIS_TERBARU-2D7FF9?style=for-the-badge&labelColor=4A4D55" alt="Download APK terbaru"></a>
+    &nbsp;
+    <a href="https://github.com/fellixtara/musedock/releases"><img src="https://img.shields.io/badge/HALAMAN_RELEASES-CHANGELOG-1F2328?style=for-the-badge&logo=github&labelColor=555860" alt="Halaman Releases"></a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/OS-Android_8.0%2B_(API_26%2B)-2D7FF9?style=flat-square&labelColor=4A4D55" alt="Android 8.0+">
+    <img src="https://img.shields.io/badge/Built_with-Kotlin_%2B_Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white&labelColor=4A4D55" alt="Kotlin + Compose">
+    <img src="https://img.shields.io/badge/Install-Direct_APK-189E68?style=flat-square&labelColor=4A4D55" alt="Direct APK">
+  </p>
+
+  <p>
+    <a href="#fitur">Fitur</a> &bull;
+    <a href="#install-dan-update">Install dan update</a> &bull;
+    <a href="#privasi">Privasi</a>
+  </p>
+</div>
+
+---
+
+Versi terbaru: **v1.9.0**.
 
 ## Fitur
 
 - Banyak akun Muse dalam satu aplikasi, sesi dan cookie terpisah per akun.
+- Group chat: kirim satu pesan ke 2-3 akun sekaligus dan baca semua
+  balasannya di satu layar.
+- Diskusi antar akun di grup (awalnya mati): satu akun menjawab, akun lain
+  memeriksa, lalu akun pertama menulis hasil akhir. Memakai lebih banyak
+  kuota, dan isi jawaban ikut dikirim ke akun lain di grup.
 - Monitor kuota token, sesi, dan pemakaian RAM per akun.
 - VPN/proxy per akun: SOCKS5, HTTP, Tunnel SSH, VLESS, VMess, dan impor
   Webshare. Setiap akun dapat dikunci ke profil VPN-nya sendiri
@@ -20,7 +47,7 @@ Versi terbaru: **v1.8.1**.
   perangkat.
 - Status VPN realtime mengikuti sambungan sebenarnya, toggle auto-on saat
   aplikasi dibuka, dan tombol shutdown untuk mematikan VPN.
-- Jalur VPN per Akun (beta): beberapa akun dapat aktif bersamaan, masing-masing lewat VPN-nya sendiri. Nyalakan di Pengaturan.
+- Jalur VPN per Akun: beberapa akun dapat aktif bersamaan, masing-masing lewat VPN-nya sendiri. Nyalakan di Pengaturan.
 - VPN menyambung ulang otomatis saat jaringan berganti atau sambungan
   putus. Selama putus, koneksi akunnya ditahan.
 - Pilih teks di chat: tekan lama pesan, ketuk **Pilih teks**, lalu salin
@@ -38,7 +65,7 @@ Versi terbaru: **v1.8.1**.
 
 ## Install dan update
 
-1. Unduh file `MuseDock-v1.8.1.apk` terbaru dari halaman
+1. Unduh file `MuseDock-v1.9.0.apk` terbaru dari halaman
    [Releases](https://github.com/fellixtara/musedock/releases).
 2. Install APK tersebut. Versi baru dapat langsung menimpa versi lama,
    jangan uninstall, agar data akun dan profil VPN tetap aman.
