@@ -15,8 +15,9 @@ Versi terbaru: **v1.8.0**.
 - VPN/proxy per akun: SOCKS5, HTTP, Tunnel SSH, VLESS, VMess, dan impor
   Webshare. Setiap akun dapat dikunci ke profil VPN-nya sendiri
   (sticky), atau memakai mode Global / Random per akun.
-- Fail-closed: akun ber-VPN ditahan sampai VPN tersambung. Bila VPN mati
-  atau gagal, akun tidak dibuka dan IP asli perangkat tidak bocor.
+- Akun ber-VPN ditahan sampai VPN tersambung, dan tidak dibuka bila VPN
+  gagal. Jika saklar utama VPN dimatikan, akun dibuka memakai IP
+  perangkat.
 - Status VPN realtime mengikuti sambungan sebenarnya, toggle auto-on saat
   aplikasi dibuka, dan tombol shutdown untuk mematikan VPN.
 - Jalur VPN per Akun (beta): beberapa akun dapat aktif bersamaan, masing-masing lewat VPN-nya sendiri. Nyalakan di Pengaturan.
