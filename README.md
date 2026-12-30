@@ -28,7 +28,7 @@
 
 ---
 
-Versi terbaru: **v1.9.1**.
+Versi terbaru: **v1.9.2**.
 
 ## Fitur
 
@@ -62,12 +62,14 @@ Versi terbaru: **v1.9.1**.
 - Ikon aplikasi baru, dan ikon globe menampilkan IP, lokasi, dan zona
   waktu.
 - Log MuseDock: satu file untuk unduhan, akun, VPN, dan Auto-Approval.
+- Dukungan & Komunitas di Pengaturan: donasi sukarela lewat QRIS dan
+  [forum Telegram](https://t.me/musedock).
 - Update aplikasi dari halaman Releases repo ini, dengan verifikasi
   SHA256 sebelum install.
 
 ## Install dan update
 
-1. Unduh file `MuseDock-v1.9.1.apk` terbaru dari halaman
+1. Unduh file `MuseDock-v1.9.2.apk` terbaru dari halaman
    [Releases](https://github.com/fellixtara/musedock/releases).
 2. Install APK tersebut. Versi baru dapat langsung menimpa versi lama,
    jangan uninstall, agar data akun dan profil VPN tetap aman.
