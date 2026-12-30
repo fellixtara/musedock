@@ -28,7 +28,7 @@
 
 ---
 
-Versi terbaru: **v1.9.0**.
+Versi terbaru: **v1.9.1**.
 
 ## Fitur
 
@@ -38,7 +38,9 @@ Versi terbaru: **v1.9.0**.
 - Diskusi antar akun di grup (awalnya mati): satu akun menjawab, akun lain
   memeriksa, lalu akun pertama menulis hasil akhir. Memakai lebih banyak
   kuota, dan isi jawaban ikut dikirim ke akun lain di grup.
-- Monitor kuota token, sesi, dan pemakaian RAM per akun.
+- Monitor kuota token, sesi, dan pemakaian RAM per akun. Tombol reload di
+  Home memperbarui kuota semua akun yang sedang aktif.
+- Detail skill dengan gambar preview dan video contoh.
 - VPN/proxy per akun: SOCKS5, HTTP, Tunnel SSH, VLESS, VMess, dan impor
   Webshare. Setiap akun dapat dikunci ke profil VPN-nya sendiri
   (sticky), atau memakai mode Global / Random per akun.
@@ -65,7 +67,7 @@ Versi terbaru: **v1.9.0**.
 
 ## Install dan update
 
-1. Unduh file `MuseDock-v1.9.0.apk` terbaru dari halaman
+1. Unduh file `MuseDock-v1.9.1.apk` terbaru dari halaman
    [Releases](https://github.com/fellixtara/musedock/releases).
 2. Install APK tersebut. Versi baru dapat langsung menimpa versi lama,
    jangan uninstall, agar data akun dan profil VPN tetap aman.
