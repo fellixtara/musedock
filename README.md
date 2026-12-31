@@ -28,7 +28,7 @@
 
 ---
 
-Versi terbaru: **v1.9.2**.
+Versi terbaru: **v1.9.3**.
 
 ## Fitur
 
@@ -39,7 +39,12 @@ Versi terbaru: **v1.9.2**.
   memeriksa, lalu akun pertama menulis hasil akhir. Memakai lebih banyak
   kuota, dan isi jawaban ikut dikirim ke akun lain di grup.
 - Monitor kuota token, sesi, dan pemakaian RAM per akun. Tombol reload di
-  Home memperbarui kuota semua akun yang sedang aktif.
+  Home memperbarui kuota semua akun yang sudah login, termasuk yang tidak
+  aktif.
+- Link dari chat dan grup dibuka di dalam MuseDock lewat jalur VPN akun
+  yang sama. Membuka browser HP meminta konfirmasi dulu.
+- Email akun dapat diisi sekali dan terisi otomatis di halaman login
+  Muse. Password tetap diisi sendiri.
 - Detail skill dengan gambar preview dan video contoh.
 - VPN/proxy per akun: SOCKS5, HTTP, Tunnel SSH, VLESS, VMess, dan impor
   Webshare. Setiap akun dapat dikunci ke profil VPN-nya sendiri
@@ -69,7 +74,7 @@ Versi terbaru: **v1.9.2**.
 
 ## Install dan update
 
-1. Unduh file `MuseDock-v1.9.2.apk` terbaru dari halaman
+1. Unduh file `MuseDock-v1.9.3.apk` terbaru dari halaman
    [Releases](https://github.com/fellixtara/musedock/releases).
 2. Install APK tersebut. Versi baru dapat langsung menimpa versi lama,
    jangan uninstall, agar data akun dan profil VPN tetap aman.
