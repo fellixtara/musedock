@@ -28,7 +28,7 @@
 
 ---
 
-Versi terbaru: **v1.9.3**.
+Versi terbaru: **v1.9.4**.
 
 ## Fitur
 
@@ -45,7 +45,9 @@ Versi terbaru: **v1.9.3**.
   yang sama. Membuka browser HP meminta konfirmasi dulu.
 - Email akun dapat diisi sekali dan terisi otomatis di halaman login
   Muse. Password tetap diisi sendiri.
-- Detail skill dengan gambar preview dan video contoh.
+- Detail skill dengan gambar preview dan video contoh. Satu API key skill
+  berlaku untuk satu perangkat; ganti HP atau install ulang perlu reset
+  dari admin di [grup Telegram](https://t.me/musedock).
 - VPN/proxy per akun: SOCKS5, HTTP, Tunnel SSH, VLESS, VMess, dan impor
   Webshare. Setiap akun dapat dikunci ke profil VPN-nya sendiri
   (sticky), atau memakai mode Global / Random per akun.
@@ -74,7 +76,7 @@ Versi terbaru: **v1.9.3**.
 
 ## Install dan update
 
-1. Unduh file `MuseDock-v1.9.3.apk` terbaru dari halaman
+1. Unduh file `MuseDock-v1.9.4.apk` terbaru dari halaman
    [Releases](https://github.com/fellixtara/musedock/releases).
 2. Install APK tersebut. Versi baru dapat langsung menimpa versi lama,
    jangan uninstall, agar data akun dan profil VPN tetap aman.
@@ -88,7 +90,8 @@ WebView tanpa dukungan multi-profil, MuseDock dibatasi ke satu akun.
 
 Data akun, cookie sesi, dan profil VPN tersimpan di perangkat pengguna.
 Kredensial profil VPN, termasuk password proxy, tersimpan terenkripsi di
-aplikasi. API key Skill hanya dikirim ke server resminya, dan fungsi
+aplikasi. API key Skill, ID acak buatan
+aplikasi, dan model HP hanya dikirim ke server skill resminya, dan fungsi
 aplikasi (bridge) hanya bisa dipanggil oleh halaman muse.ai. MuseDock
 tidak mengirim data akun ke server pengembang. Koneksi akun berjalan
 langsung ke muse.ai, melalui VPN/proxy pilihan pengguna bila diaktifkan.
